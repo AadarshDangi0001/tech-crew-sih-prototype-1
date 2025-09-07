@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen; background:#0f1218; color:#f5f7fa; }
+.app-header { padding:1rem 2rem; background:linear-gradient(135deg,#182335,#0d121b); border-bottom:1px solid #1e2936; font-weight:600; letter-spacing:.5px; }
+.app-shell main { padding:2rem; }
+.pad { padding:1rem; background:#16202c; border:1px solid #223040; border-radius:12px; max-width:640px; }
+a { color:#4aa8ff; }
+button { background:#2563eb; color:#fff; border:none; padding:.7rem 1.1rem; border-radius:8px; cursor:pointer; font-weight:500; }
+button:hover { background:#1d4ed8; }
+input, select, textarea { background:#121a24; border:1px solid #243445; padding:.65rem .75rem; border-radius:8px; color:#e2e8f0; width:100%; }
+.card { background:#16202c; border:1px solid #223040; padding:1rem; border-radius:12px; }
+.flex { display:flex; }
+.gap { gap:1rem; }
+.grid { display:grid; gap:1rem; }
+.text-muted { color:#94a3b8; font-size:.9rem; }
